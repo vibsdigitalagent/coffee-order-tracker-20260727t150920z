@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Coffee Order Tracker",
+    "slug": "coffee-order-tracker",
+    "version": "1.0.0",
+    "platforms": ["web"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
